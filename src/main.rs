@@ -233,7 +233,7 @@ async fn main() -> Result<(), Error> {
 
     let data = ap_config.to_request_data();
     tokio::spawn(async move {
-        let mut ticker = interval(Duration::from_secs(60));
+        let mut ticker = interval(Duration::from_secs(900));
         
         loop {
             // Wait for the next tick (the first tick completes immediately)
