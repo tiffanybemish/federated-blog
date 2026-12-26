@@ -31,7 +31,7 @@ jobs:
         context: .
         push: true
         tags: |
-          ghcr.io/lukebemish/federated-blog:${{ steps.capture-commit-date.outputs.date }}
-          ghcr.io/lukebemish/federated-blog:latest
+          ghcr.io/tiffanybemish/federated-blog:${{ steps.capture-commit-date.outputs.date }}
+          ghcr.io/tiffanybemish/federated-blog:latest
         cache-from: type=gha
         cache-to: type=gha,mode=max
